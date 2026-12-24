@@ -1,0 +1,52 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fb;
+    color: #20243a;
+}
+
+header {
+    padding: 25px 8%;
+    background: #29234f;
+    color: white;
+}
+
+header h2 {
+    font-size: 28px;
+}
+
+header p {
+    color: #c8c3e8;
+    margin-top: 5px;
+}
+
+.welcome {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.welcome h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+button {
+    background: #6658d3;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 16px;
+}
